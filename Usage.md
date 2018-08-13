@@ -22,10 +22,17 @@ Generate the desired number of stories using CSW. This repo works with output fi
 
 ## Training and Testing.
 ### 1. Run Training/Testing.
-The `train` function in `run_experiment.py` trains a network and saves accuracies and losses in the experiment's results folder. See the argument descriptions for more details. `slurms/run_tests_writer.py` contains a module to generate bash scripts to train and test networks. 
+The `train` function in `run_experiment.py` trains a network and saves accuracies and losses in the experiment's results folder. See the argument descriptions for more details. The `write_run_training()` module in `slurms/run_tests_writer.py` generates bash scripts to train and test networks. 
 ### 2. Generate Accuracy Plots.
 To generate accuracy plots, use `analysis/generate_accuracy_plots.py`.
 
-##. Performing Decoding Analysis.    
-###. Run State Analysis for Decoding.
-    b. Perform Decoding Analysis.
+## Performing Decoding Analysis.  
+### 1. Generate Analysis Data.
+To obtain network states used in decoding analysis, we run a trained network on a dataset containing 100 samples containing the same input sequence. To generate this dataset, use `experiment_creators/create_analysis_data.py`. See `slurms/create_analysis_data.sh` for sample use.
+### 2. Run State Analysis for Decoding.
+The `analyze()` function in `run_experiment.py` runs a trained network (whose previously trained state is saved in the experiment's checkpoints directory) on a specified dataset and saves the networks' state histories. The `write_run_analysis()` module in `slurms/run_tests_writer.py` generates bash scripts to run this analysis.
+### 3. Fill In Hard-Coded Sections.
+The decoding script requires two pieces of hard-coded information: (1) the sequence of words used when running the `analyze()` function in `run_experiment.py` and (2) the indices in the input sequence at which we can find each filler word. These pieces of information are hard-coded in `decode_history.py` in the `filler_indices` and `input_sequences` dictionary, respectively.
+To determine this information, use `experiment_creators/get_filler_inputindices.py` to print the input sequence used for analysis. See `slurms/get_filler_inputindices.sh` for sample use.
+### 4. Perform Decoding Analysis.
+To train and test the decoding map, use `analysis/decode_history.py`. See `slurms/decode_history.sh` for sample use.
