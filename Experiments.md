@@ -25,7 +25,7 @@ This page contains instructions for re-creating specific experiments. These inst
 4. Generate Split Datasets.
 * `python [base_dir]/generalized_schema_learning/experiment_creators/split_data.py fixedfiller_gensymbolicstates_100000_1_testunseen_AllQs "['QDessert_bought','QDrink_bought','QEmcee','QFriend','QPoet','QSubject']" "['Sarah','tea','sorbet','coffee','mousse','juice','QDrink_bought','pastry','Jane','John','milk','Order_dessert','BEGIN','espresso','Subject_performs','Olivia','Anna','Say_goodbye','Emcee_intro','Sit_down','?','Order_drink','Pradeep','QSubject','END','zzz','Poet_performs','cheesecake','QFriend','Bill','QDessert_bought','chocolate','water','cookie','QEmcee','cupcake','latte','QPoet','Will','Julian','candy','cake','Mariko','Subject_declines']"`
 5. Train and Test.
-* `python [base_dir]/generalized_schema_learning/run_experiment.py --function=train --exp_name=fixedfiller_gensymbolicstates_100000_1_testunseen_AllQs--filler_type=fixed_filler--model_name=[model] --num_epochs=6000 --trial_num=0` (Replace `[model]` with each model (`RNN-LN`, `LSTM-LN`, `RNN-LN-FW`, `NTM2`.)
+* `python [base_dir]/generalized_schema_learning/run_experiment.py --function=train --exp_name=fixedfiller_gensymbolicstates_100000_1_testunseen_AllQs --filler_type=fixed_filler--model_name=[model] --num_epochs=6000 --trial_num=0` (Replace `[model]` with each model (`RNN-LN`, `LSTM-LN`, `RNN-LN-FW`, `NTM2`.)
 6. Generate Accuracy Plots.
 * `python [base_dir]/generalized_schema_learning/analysis/generate_accuracy_plots.py --exp_folder=fixedfiller_gensymbolicstates_100000_1_testunseen_AllQs/fixed_filler/ --exp_title="Fixed Random Representation\nAllQs, Previously Unseen Fillers" --trial_num=0`
 
