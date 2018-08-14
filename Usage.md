@@ -16,7 +16,7 @@ Generate the desired number of stories using CSW. This repo works with output fi
 
 **d.**  If needed, update `train()` in `run_experiment.py` to compute and save split test accuracies.
 
-**e.** Use `experiment_creators/get_hardcoded_indices.py` to determine the indices that need to be hard-coded in `data_util.py` and `analysis/decode_history.py`. One of the arguments is the wordlist used in the experiment, which is in the `Xy_english.txt` in the experiment's data folder. See `slurms/get_hardcoded_indices.sh` for sample use.
+**e.** Use `experiment_creators/get_hardcoded_indices.py` to determine the indices that need to be hard-coded in `data_util.py`. One of the arguments is the wordlist used in the experiment, which is in the `Xy_english.txt` in the experiment's data folder. See `slurms/get_hardcoded_indices.sh` for sample use.
 
 **f.** Update the padding_index and, if needed, FILLER_INDICES (only applicable to variable_filler experiments) for this experiment in `data_util.py`.
 
