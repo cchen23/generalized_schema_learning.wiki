@@ -14,7 +14,7 @@ This page contains instructions for re-creating specific experiments. These inst
 5. Train and Test.
 * `python [base_dir]/generalized_schema_learning/run_experiment.py --function=train --exp_name=fixedfiller_gensymbolicstates_100000_1_AllQs --filler_type=fixed_filler--model_name=[model] --num_epochs=2000 --trial_num=0` (Replace `[model]` with each model (`RNN-LN`, `LSTM-LN`, `RNN-LN-FW`, `NTM2`.)
 6. Generate Accuracy Plots.
-* `python [base_dir]/generalized_schema_learning/analysis/generate_accuracy_plots.py --exp_folder=fixedfiller_gensymbolicstates_100000_1_AllQs/fixed_filler/ --exp_title="Fixed Random Representation\nAllQs, Previously Seen Fillers" --trial_num=0`
+* `python [base_dir]/generalized_schema_learning/analysis/generate_accuracy_plots.py --exp_folder=fixedfiller_gensymbolicstates_100000_1_AllQs/fixed_filler/ --exp_title="Fixed Random Representation" --exp_title2="AllQs, Previously Seen Fillers" --trial_num=0`
 
 # Experiment 2: Fixed, Previously Unseen Fillers.
 1. The same as Step 1 in Experiment 1.
@@ -27,7 +27,7 @@ This page contains instructions for re-creating specific experiments. These inst
 5. Train and Test.
 * `python [base_dir]/generalized_schema_learning/run_experiment.py --function=train --exp_name=fixedfiller_gensymbolicstates_100000_1_testunseen_AllQs --filler_type=fixed_filler--model_name=[model] --num_epochs=6000 --trial_num=0` (Replace `[model]` with each model (`RNN-LN`, `LSTM-LN`, `RNN-LN-FW`, `NTM2`.)
 6. Generate Accuracy Plots.
-* `python [base_dir]/generalized_schema_learning/analysis/generate_accuracy_plots.py --exp_folder=fixedfiller_gensymbolicstates_100000_1_testunseen_AllQs/fixed_filler/ --exp_title="Fixed Random Representation\nAllQs, Previously Unseen Fillers" --trial_num=0`
+* `python [base_dir]/generalized_schema_learning/analysis/generate_accuracy_plots.py --exp_folder=fixedfiller_gensymbolicstates_100000_1_testunseen_AllQs/fixed_filler/ --exp_title="Fixed Random Representation" --exp_title2="AllQs, Previously Unseen Fillers" --trial_num=0`
 
 # Experiment 3: Variable, Previously Unseen Fillers.
 1. Generate Stories.
@@ -46,8 +46,8 @@ This page contains instructions for re-creating specific experiments. These inst
 * `python [base_dir]/generalized_schema_learning/run_experiment.py --function=train --exp_name=variablefiller_gensymbolicstates_100000_1_testunseen_AllQs --filler_type=variable_filler --model_name=[model] --num_epochs=30000 --trial_num=0` (Replace `[model]` with each model (`RNN-LN`, `LSTM-LN`, `RNN-LN-FW`, `NTM2`.)
 * `python [base_dir]/generalized_schema_learning/run_experiment.py --function=train --exp_name=variablefiller_gensymbolicstates_100000_1_testunseen_QSubject --filler_type=variable_filler --model_name=[model] --num_epochs=3000 --trial_num=0` (Replace `[model]` with each model (`RNN-LN`, `LSTM-LN`, `RNN-LN-FW`, `NTM2`.)
 6. Generate Accuracy Plots.
-* `python [base_dir]/generalized_schema_learning/analysis/generate_accuracy_plots.py --exp_folder=variablefiller_gensymbolicstates_100000_1_testunseen_AllQs/variable_filler/ --exp_title="Variable Random Representation\nAllQs, Previously Unseen Fillers" --trial_num=0`
-* `python [base_dir]/generalized_schema_learning/analysis/generate_accuracy_plots.py --exp_folder=variablefiller_gensymbolicstates_100000_1_testunseen_QSubject/variable_filler/ --exp_title="Variable Random Representation\nQSubject, Previously Unseen Fillers" --trial_num=0`
+* `python [base_dir]/generalized_schema_learning/analysis/generate_accuracy_plots.py --exp_folder=variablefiller_gensymbolicstates_100000_1_testunseen_AllQs/variable_filler/ --exp_title="Variable Random Representation" --exp_title2="AllQs, Previously Unseen Fillers" --trial_num=0`
+* `python [base_dir]/generalized_schema_learning/analysis/generate_accuracy_plots.py --exp_folder=variablefiller_gensymbolicstates_100000_1_testunseen_QSubject/variable_filler/ --exp_title="Variable Random Representation" --exp_title2="QSubject, Previously Unseen Fillers" --trial_num=0`
 # Experiment 4: Decoding.
 1. Generate Analysis Data.
 * `python [base_dir]/generalized_schema_learning/experiment_creators/create_analysis_data.py variablefiller_gensymbolicstates_100000_1_testunseen_AllQs`
