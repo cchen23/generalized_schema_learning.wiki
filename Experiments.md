@@ -1,5 +1,7 @@
 This page contains instructions for re-creating specific experiments. These instructions assume that the [modified CSW code](https://github.com/cchen23/narrative) is in `home_dir` and the code in this repo is in `base_dir`, where `home_dir` and `base_dir` are defined in `directories.py`. (In the following commands, `[base_dir]` should be replaced with the directory that `base_dir` is set to in `directories.py`.)
 
+In this repo we include pre-generated data and checkpoints of trained networks in `data.zip` and `checkpoints.zip`, respectively.
+
 # Experiment 1: Fixed, Previously Seen Fillers.
 1. Generate Stories.
 * `python [base_dir]/narrative/src/run_engine.py fixedfiller_train 80000 1`
