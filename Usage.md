@@ -24,7 +24,7 @@ Generate the desired number of stories using CSW. This repo works with output fi
 ### 1. Run Training/Testing.
 The `train` function in `run_experiment.py` trains a network and saves accuracies and losses in the experiment's results folder. See the argument descriptions for more details. The `write_run_training()` module in `slurms/run_tests_writer.py` generates bash scripts to train and test networks. 
 ### 2. Generate Accuracy Plots.
-To generate accuracy plots, use `analysis/generate_accuracy_plots.py`.
+To generate accuracy plots over training epochs, use `analysis/generate_accuracy_plots.py`. To generate bar charts of accuracy at a specific epoch, use `analysis/generate_accuracy_bargraphs_multitrials.py`.
 
 ## Performing Decoding Analysis.  
 ### 1. Generate Analysis Data.
@@ -36,3 +36,5 @@ The decoding script requires two pieces of hard-coded information: (1) the seque
 To determine this information, use `experiment_creators/get_filler_inputindices.py` to print the input sequence used for analysis. See `slurms/get_filler_inputindices.sh` for sample use.
 ### 4. Perform Decoding Analysis.
 To train and test the decoding map, use `analysis/decode_history.py`. See `slurms/decode_history.sh` for sample use.
+### 5. Plot Decoding Analysis Results.
+To plot decoding scores over the course of an input sequence, use `analysis/decode_history_singleplot.py`. Note that input sequence is hard-coded.
