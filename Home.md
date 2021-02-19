@@ -29,3 +29,6 @@ Welcome to the generalized_schema_learning wiki! This wiki contains details for 
 * Figure 4 was created using `decode_history_singleplot.py`.
 * Figure 5 was created using `create_readwrite_weights_plots.py`.
 * Figures 6-11 were created using `create_correlation_retention_plots.py`.
+
+# Data, Checkpoints, and Results
+* The data and trained checkpoints are available [here](https://drive.google.com/drive/folders/1M3ZyjhUTlkhgOy37-y0_Q8HNQR093VGA?usp=sharing).
